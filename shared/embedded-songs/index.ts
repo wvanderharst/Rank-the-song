@@ -47,6 +47,7 @@ import { songs as hits_Nederland_top_50_2025_songs } from "./hits_Nederland_top_
 import { songs as hits_Wereld_top_50_2025_songs } from "./hits_Wereld_top_50_2025";
 import { songs as radio_10_top_4000_2025_op_volgorde_songs } from "./radio_10_top_4000_2025_op_volgorde";
 import { songs as top2000_top2025_songs } from "./top2000_top2025";
+import { songs as top2000_top2026_songs } from "./top2000_top2026";
 import { songs as top_100_aller_tijden_songs } from "./top_100_aller_tijden";
 import { songs as top_100_most_streamed_songs_on_spotify_updated_songs } from "./top_100_most_streamed_songs_on_spotify_updated";
 import { songs as top_100_over_1985_songs } from "./top_100_over_1985";
@@ -148,6 +149,7 @@ export const songListManifest: SongListInfo[] = [
   { id: "hits_Wereld_top_50_2025", name: "Hits Wereld Top 50 2025", songCount: hits_Wereld_top_50_2025_songs.length },
   { id: "radio_10_top_4000_2025_op_volgorde", name: "Radio 10 Top 4000 2025 Op Volgorde", songCount: radio_10_top_4000_2025_op_volgorde_songs.length },
   { id: "top2000_top2025", name: "Top 2000 (2025)", songCount: top2000_top2025_songs.length },
+  { id: "top2000_top2026", name: "Top 2000 (2026)", songCount: top2000_top2026_songs.length },
   { id: "top_100_aller_tijden", name: "Top 100 Aller Tijden", songCount: top_100_aller_tijden_songs.length },
   { id: "top_100_most_streamed_songs_on_spotify_updated", name: "Top 100 Most Streamed Songs On Spotify Updated", songCount: top_100_most_streamed_songs_on_spotify_updated_songs.length },
   { id: "top_100_over_1985", name: "Top 100 Over 1985", songCount: top_100_over_1985_songs.length },
@@ -244,6 +246,7 @@ const songListsById: Record<string, Song[]> = {
   "hits_Wereld_top_50_2025": hits_Wereld_top_50_2025_songs,
   "radio_10_top_4000_2025_op_volgorde": radio_10_top_4000_2025_op_volgorde_songs,
   "top2000_top2025": top2000_top2025_songs,
+  "top2000_top2026": top2000_top2026_songs,
   "top_100_aller_tijden": top_100_aller_tijden_songs,
   "top_100_most_streamed_songs_on_spotify_updated": top_100_most_streamed_songs_on_spotify_updated_songs,
   "top_100_over_1985": top_100_over_1985_songs,
@@ -296,7 +299,7 @@ export function getEmbeddedSongs(listId: string): Song[] {
   return songListsById[listId] || [];
 }
 
-export const DEFAULT_SONG_LIST_ID = "top2000_top2025";
+export const DEFAULT_SONG_LIST_ID = "top2000_top2026";
 
 export function getDefaultSongs(): Song[] {
   return getEmbeddedSongs(DEFAULT_SONG_LIST_ID);
